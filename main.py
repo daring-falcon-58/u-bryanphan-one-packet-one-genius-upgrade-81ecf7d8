@@ -28,9 +28,13 @@ first, published in full in the kit's competition.yaml):
 
 Selection: 40 candidates written and scored 0-5 per judge criterion with
 written notes (full table in candidates.md). The winner scored 25/25,
-the only perfect score; runners-up are the curry-leaf ghee tadka (24/25)
-and preserved lemon (24/25). No live-judge A/B ran: no judge calls were
-made and no judge numbers are claimed anywhere. Selection is structured
+the only perfect score; the preserved-lemon runner-up scored 24/25 and is
+held in reserve. (The curry-leaf ghee tadka also scored 24/25 but was
+demoted after the artifact check: a live entry already blooms curry
+leaves in hot oil. The bonito-flakes line scored 23/25 but was killed:
+a live artifact already has flakes curling and dancing in the steam.)
+No live-judge A/B ran: no judge calls were made and no judge numbers are
+claimed anywhere. Selection is structured
 manual scoring against the published brief plus a mandatory originality
 check against the live field.
 
